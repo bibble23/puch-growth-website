@@ -1,0 +1,100 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --cream: #f4f0e8;
+  --paper: #fffdf8;
+  --ink: #11130f;
+  --deep-green: #1e3a2f;
+  --border: #d9d2c5;
+  --muted: #5f6158;
+  --shadow: rgba(17, 19, 15, 0.08);
+  --font-editorial: "Iowan Old Style", "Baskerville", "Palatino Linotype", serif;
+  --font-sans: "Avenir Next", "Segoe UI", "Helvetica Neue", sans-serif;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  min-height: 100%;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background:
+    radial-gradient(1200px 480px at 0% -10%, #f8f3e8, transparent 60%),
+    radial-gradient(1000px 360px at 100% 0%, #efe8da, transparent 58%),
+    repeating-linear-gradient(
+      0deg,
+      rgba(17, 19, 15, 0.018) 0,
+      rgba(17, 19, 15, 0.018) 1px,
+      transparent 1px,
+      transparent 22px
+    ),
+    var(--cream);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  line-height: 1.5;
+}
+
+.display-headline {
+  font-family: var(--font-editorial);
+  font-size: clamp(3.2rem, 7.8vw, 6.8rem);
+  line-height: 0.95;
+  letter-spacing: -0.03em;
+}
+
+.section-headline {
+  font-family: var(--font-editorial);
+  font-size: clamp(2.5rem, 5.3vw, 4rem);
+  line-height: 1;
+  letter-spacing: -0.02em;
+}
+
+.eyebrow {
+  font-size: 0.72rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  font-weight: 600;
+  color: var(--deep-green);
+}
+
+.section-number {
+  margin: 0;
+  font-family: var(--font-editorial);
+  font-size: clamp(2.3rem, 4.5vw, 3.7rem);
+  line-height: 0.9;
+  letter-spacing: -0.03em;
+  color: #2b4b3c;
+}
+
+.premium-card {
+  border: 1px solid var(--border);
+  border-radius: 1.7rem;
+  background: var(--paper);
+  transition: transform 220ms ease, box-shadow 220ms ease, border-color 220ms ease;
+}
+
+.premium-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 14px 30px var(--shadow);
+}
+
+.soft-shadow {
+  box-shadow: 0 16px 34px var(--shadow);
+}
+
+.section-divider {
+  border-top: 1px solid var(--border);
+}
